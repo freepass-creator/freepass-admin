@@ -16,7 +16,7 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 
 const dataMode = process.argv.includes('--data');
 const ENV = '.env.local';
-const SERVICE_ACCOUNT_PATH = 'C:/Users/admin/Downloads/freepasserp5-e7249ebaa792.json';
+const SERVICE_ACCOUNT_PATH = 'C:/Users/admin/keys/freepasserp5-e7249ebaa792.json';
 
 if (existsSync(ENV) && !process.argv.includes('--force')) {
   console.error(`${ENV} 이 이미 있습니다. 덮어쓰려면 --force 를 붙이세요.`);
